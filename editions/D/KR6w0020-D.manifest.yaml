@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR6w0020/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0020/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 惟教三昧（存卷下　前殘）
+  identifiers:
+    krp: KR6w0020
+    cbeta: D20n8869
+    cbeta_old_id: D20n8869
+    authorityid: CA0008019
+    json_key: D8869
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D20/D20n8869.xml
+    old_id: D20n8869
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0020_000-D.yaml, hash: 'sha256:b1184d713525b464af42e5979ac84d5bae89bc57e24b90816c40f25833625324'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0020_000-D.markers.yaml, hash: 'sha256:15c46c14effe3c617c9f51f8d322291a679b022e9be8ce0f9784a3a37e8170c7'}
+table_of_contents: []
+hash: sha256:aa8e2e69d570dce430d14434c5552f42964b3d30751c08237c3716ad667793b7
