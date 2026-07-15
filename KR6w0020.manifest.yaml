@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6w0020/v1
 canonical_location: https://kanripo.org/bkk/KR6w0020/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 惟教三昧（存卷下　前殘）
   source:
@@ -18,8 +18,11 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0020_000.yaml, hash: 'sha256:b1184d713525b464af42e5979ac84d5bae89bc57e24b90816c40f25833625324'}
+  - {seq: 0, filename: KR6w0020_000.yaml, hash: 'sha256:6bbd9a6f54e69decc21f26eaa289da2e6d22dc25574d6a85c4f16d300c98feaf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0020_000.markers.yaml, hash: 'sha256:4b82719035d79d49790f520ecfe67fad436d984702c498fce37f7ba8811936ae'}
+  - {seq: 0, role: markers, filename: assets/KR6w0020_000.markers.yaml, hash: 'sha256:b3a5676d0e7516aecc4edddcfa293768a1fbbb7790c213f4f43f68d373407a7d'}
 table_of_contents: []
-hash: sha256:ed600d7013f9ca7766456e58b65be67afa8c9c32bb4a396eae5cff881caca11d
+hash: sha256:194c414aac447e51c18e87025add1472bfa07e3994f29c3b53907dd6bb58a89d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
