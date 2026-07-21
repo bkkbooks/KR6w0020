@@ -18,11 +18,11 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0020_000.yaml, hash: 'sha256:6bbd9a6f54e69decc21f26eaa289da2e6d22dc25574d6a85c4f16d300c98feaf'}
+  - {seq: 0, filename: KR6w0020_000.yaml, hash: 'sha256:511b84f963de3a2dddcd45219b988f805bc54a3322fc48449f2737beb267fb59'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0020_000.markers.yaml, hash: 'sha256:b3a5676d0e7516aecc4edddcfa293768a1fbbb7790c213f4f43f68d373407a7d'}
+  - {seq: 0, role: markers, filename: assets/KR6w0020_000.markers.yaml, hash: 'sha256:b1d8360838fe37e7356e18d91c08aeb80b88a0b173129f5391562f8fcda90a09'}
 table_of_contents: []
-hash: sha256:194c414aac447e51c18e87025add1472bfa07e3994f29c3b53907dd6bb58a89d
+hash: sha256:e922037acc21f2d2e7d7054557a1026a1bcdca401970665a3aebd8eab6d7273f
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

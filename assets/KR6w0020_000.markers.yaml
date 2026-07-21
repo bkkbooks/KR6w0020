@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6w0020/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6w0020_D_000-0001a, ed: D, 'n': 0001a, source_xml_id: D20.8869.0001a}
   - {type: line-break, offset: 0, content: '', id: KR6w0020_D_000-0001a01, ed: D, 'n': 0001a01}
   - {type: xml-element, offset: 0, content: '', id: pD20p0001a0101, name: p, role: open, attrs: {'xml:id': pD20p0001a0101}}
@@ -1323,6 +1323,5 @@ markers:
   - {type: xml-element, offset: 6563, content: '', id: pD20p0024a1801, name: p, role: open, attrs: {'xml:id': pD20p0024a1801, style: 'margin-left:12em'}}
   - {type: substitution, offset: 6567, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19653}}
   - {type: xml-element, offset: 6569, content: '', id: pD20p0024a1801_end, name: p, role: close, attrs: {'xml:id': pD20p0024a1801, style: 'margin-left:12em'}}
-  body: []
   back: []
-hash: sha256:b3a5676d0e7516aecc4edddcfa293768a1fbbb7790c213f4f43f68d373407a7d
+hash: sha256:b1d8360838fe37e7356e18d91c08aeb80b88a0b173129f5391562f8fcda90a09
